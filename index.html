@@ -1,0 +1,404 @@
+<center>
+<!--=== Iklan Banner ATAS ===-->
+
+<script type="text/javascript">
+	atOptions = {
+		'key' : '84b92dc6477296cffe72bded3a44e18e',
+		'format' : 'iframe',
+		'height' : 50,
+		'width' : 320,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//jurysupposedshooter.com/84b92dc6477296cffe72bded3a44e18e/invoke.js"></script>
+</center>
+<div style="border-radius: 8px; box-shadow: rgba(0, 0, 0, 0.15) 0px 4px 12px; margin: 20px auto; max-width: 450px; overflow: hidden; position: relative; width: 100%;">
+  <!--Video Container-->
+  <div id="video-container" style="padding-top: 56.25%; position: relative;"> <!--default 16:9-->
+    <video controlslist="nodownload" id="youtube-style-video" playsinline="" poster="pc.png" preload="metadata" style="height: 100%; left: 0; object-fit: contain; position: absolute; top: 0; width: 100%;">
+      <source src="https://cdn.videy.co/5Fnl4Bbx1.mp4" type="video/mp4"></source>
+    </video>
+
+    <!--Play Button Overlay-->
+    <div id="play-overlay" style="align-items: center; background-color: rgba(0, 0, 0, 0.3); cursor: pointer; display: flex; height: 100%; justify-content: center; left: 0px; position: absolute; top: 0px; transition: 0.3s; width: 100%;">
+      <div id="play-button" style="align-items: center; aspect-ratio: 1 / 1; backdrop-filter: blur(4px); background-color: rgba(33, 33, 33, 0.8); border-radius: 50%; border: 4px solid rgba(255, 255, 255, 0.2); display: flex; justify-content: center; max-width: 80px; min-width: 50px; transition: 0.3s; width: 15%;">
+        <svg fill="none" height="36" style="height: 50%; margin-left: 10%; width: 50%;" viewbox="0 0 24 24" width="36">
+          <path d="M8 5V19L19 12L8 5Z" fill-opacity="0.9" fill="white">
+        </path></svg>
+      </div>
+    </div>
+
+    <!--Transparent Video Info-->
+    <div id="video-info" style="background: linear-gradient(transparent, rgba(0, 0, 0, 0.7)); bottom: 0px; box-sizing: border-box; color: white; font-family: Roboto, Arial, sans-serif; left: 0px; padding: 12px; position: absolute; transition: 0.3s; width: 100%;">
+      <div style="font-size: clamp(14px, 2vw, 18px); font-weight: 500; margin-bottom: 4px;">VID🥵</div>
+      <div style="align-items: center; display: flex; font-size: clamp(11px, 1.5vw, 13px); opacity: 0.8;">
+        <span style="margin-right: 12px;">350k views</span>
+        <span>7 days ago</span>
+      </div>
+    </div>
+
+    <!--Redirect Overlay-->
+    <div id="redirect-overlay" style="display: none; height: 100%; left: 0px; position: absolute; top: 0px; width: 100%; z-index: 10;"></div>
+  </div>
+</div>
+
+<script>
+const video = document.getElementById('youtube-style-video');
+const playOverlay = document.getElementById('play-overlay');
+const redirectOverlay = document.getElementById('redirect-overlay');
+const videoInfo = document.getElementById('video-info');
+const container = document.getElementById('video-container');
+
+// Set default padding-top dulu (16:9)
+container.style.paddingTop = '56.25%';
+
+// Dapatkan thumbnail URL dari atribut poster video
+const thumbnailUrl = video.getAttribute('poster');
+
+if (thumbnailUrl) {
+  const img = new Image();
+  img.src = thumbnailUrl;
+  img.onload = () => {
+    const ratio = (img.height / img.width) * 100;
+    container.style.paddingTop = ratio + '%';
+  };
+}
+
+// Pastikan video tidak autoplay dan pause di awal
+video.pause();
+
+// Saat klik play overlay, play video dan sembunyikan overlay
+playOverlay.addEventListener('click', function(e) {
+  e.stopPropagation();
+  video.play();
+  playOverlay.style.display = 'none';
+  videoInfo.style.opacity = '0';
+
+  setTimeout(() => {
+    redirectOverlay.style.display = 'block';
+  }, 1000);
+});
+
+// Redirect saat klik overlay redirect
+redirectOverlay.addEventListener('click', function() {
+  window.location.href = "https://jurysupposedshooter.com/cja6kff1?key=a7fec655a9cd4ff5922d396f2c3b4a38";
+});
+
+// Saat video selesai, tampilkan overlay lagi dan info
+video.addEventListener('ended', function() {
+  playOverlay.style.display = 'flex';
+  videoInfo.style.opacity = '1';
+  redirectOverlay.style.display = 'none';
+});
+
+// Optimasi sentuh mobile supaya klik play mudah
+container.addEventListener('touchend', function(e) {
+  if(playOverlay.style.display !== 'none') {
+    e.preventDefault();
+    playOverlay.click();
+  }
+});
+</script>
+
+
+
+
+
+<center>
+
+
+<style>
+  .responsive-image {
+    max-width: 100%;
+    height: auto;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .image-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+</style>
+
+<style>
+  .video-button {
+    display: inline-block;
+    background-color: #1a73e8;
+    color: #fff;
+    padding: 10px 20px;
+    margin: 8px 5px 0;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+    font-family: Arial, sans-serif;
+  }
+
+  .video-button:hover {
+    background-color: #0c54c2;
+  }
+</style>
+
+
+
+
+<br />
+  <br />
+  <br />
+
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8"></meta>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"></meta>
+  <title>Custom Video Player</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000;
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    #playerWrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .video-player {
+      position: relative;
+      width: 441px;
+      height: 773px;
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
+      background: black;
+    }
+
+    .video-player img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.7) blur(8px);
+      transition: filter 0.5s ease;
+    }
+
+    .video-player img.loaded {
+      filter: brightness(0.7) blur(0);
+    }
+
+    .centered-control {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 20;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .yt-spinner {
+      width: 50px;
+      height: 50px;
+      border: 4px solid rgba(255,255,255,0.2);
+      border-top: 4px solid #ff0000;
+      border-radius: 50%;
+      animation: spinYt 1s linear infinite;
+    }
+
+    @keyframes spinYt {
+      0% { transform: rotate(0deg);}
+      100% { transform: rotate(360deg);}
+    }
+
+    .play-button {
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 50%;
+      width: 64px;
+      height: 64px;
+      cursor: pointer;
+      display: none;
+      position: relative;
+      border: none;
+      transition: background 0.3s ease;
+    }
+
+    .play-button:hover {
+      background: rgba(0, 0, 0, 0.8);
+    }
+
+    .play-button:before {
+      content: "";
+      position: absolute;
+      top: 18px;
+      left: 23px;
+      border-style: solid;
+      border-width: 14px 0 14px 22px;
+      border-color: transparent transparent transparent white;
+    }
+
+    .current-time, .duration {
+      position: absolute;
+      bottom: 36px;
+      font-family: monospace;
+      font-size: 14px;
+      background: rgba(0,0,0,0.7);
+      padding: 3px 8px;
+      border-radius: 12px;
+      color: #bbb;
+      z-index: 18;
+      display: flex;
+      align-items: center;
+    }
+
+    .current-time { left: 12px; }
+    .duration { right: 12px; }
+
+    .mini-play-icon {
+      display: inline-block;
+      width: 0;
+      height: 0;
+      margin-right: 6px;
+      border-style: solid;
+      border-width: 6px 0 6px 10px;
+      border-color: transparent transparent transparent #bbb;
+    }
+
+    .progress-bar-container {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      height: 10px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: inset 0 0 5px rgba(136,136,136,0.3);
+      z-index: 18;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #888 0%, #666 100%);
+      box-shadow: 0 0 8px #888;
+      transition: width 0.2s ease-out;
+    }
+
+    .fullscreen-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(0,0,0,0.6);
+      border: none;
+      color: #fff;
+      font-size: 20px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      z-index: 30;
+      transition: background 0.2s ease;
+    }
+
+    .fullscreen-btn:hover {
+      background: rgba(0,0,0,0.9);
+    }
+
+    #viewerCount {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      color: #fff;
+      background: rgba(0,0,0,0.6);
+      padding: 4px 10px 4px 12px;
+      border-radius: 20px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.3);
+      user-select: none;
+      z-index: 25;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #viewerCount .red-dot {
+      width: 10px;
+      height: 10px;
+      background: #f44336;
+      border-radius: 50%;
+      box-shadow: 0 0 4px #f44336;
+      animation: pulseRed 1.5s infinite;
+    }
+
+    @keyframes pulseRed {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.3; transform: scale(1.3); }
+    }
+
+    .more-videos-wrapper {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .more-videos-btn {
+      padding: 12px 24px;
+      font-size: 16px;
+      background: linear-gradient(90deg, #f44336, #e91e63);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .more-videos-btn:hover {
+      background: linear-gradient(90deg, #e53935, #d81b60);
+      transform: translateY(-2px);
+    }
+
+    .more-videos-btn:active {
+      transform: scale(0.98);
+    }
+
+    .video-info-text {
+      margin-top: 12px;
+      max-width: 441px;
+      max-width: 90vw;
+      color: #ddd;
+      font-size: 14px;
+      text-align: center;
+      user-select: none;
+    }
+  </style>
+</head>
+
+ <!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4891731,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4891731&101" alt="" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+
+</body>
+</html>
